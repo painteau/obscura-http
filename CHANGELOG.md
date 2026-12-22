@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Adresse du siège de l'association : 2 rue Maria Casarès, 69100 Villeurbanne (nouveau SIRET 488 930 819 00047).
+
 ### Added
 - `LICENSE.md`: BZ-1.1 (BREIZHZION Personal Use License), the licence of every public repository of
   the fleet; the repository was public without any licence.
